@@ -1,28 +1,32 @@
-# বাজার দর (BazarDor)
+# BazarDor (Daily Market Prices)
 
-**বাজার দর (BazarDor)** হলো বাংলাদেশের নিত্যপ্রয়োজনীয় পণ্যের প্রতিদিনের খুচরা বাজারদর জানার একটি আধুনিক, রেসপন্সিভ ওয়েব অ্যাপ্লিকেশন। এখানে চাল, ডাল, তেল, সবজি, মাছ, মাংস, ডিম-দুধ ও মসলাসহ বিভিন্ন পণ্যের আজকের দাম, দামের ওঠানামা এবং দেশের প্রধান বাজারভিত্তিক সর্বনিম্ন, সর্বোচ্চ ও গড় মূল্য সহজেই দেখা যায়।
+**BazarDor** is a modern, responsive web application that provides daily retail market prices of essential commodities in Bangladesh. Users can easily explore today's prices, price fluctuations, and the minimum, maximum, and average prices of various products across major markets in the country, including rice, lentils, oil, vegetables, fish, meat, eggs, milk, and spices.
 
-## ✨ ৫টি প্রধান বৈশিষ্ট্য (5 Key Features)
+## ✨ 5 Key Features
 
-1. **লাইভ প্রাইস টিকার ও ক্যাটাগরি নেভিগেশন:** নেভবারের নিচে চলমান মার্কি টিকার এবং ৮টি পণ্যের ধরন (চাল, ডাল, তেল, সবজি, মাছ, মাংস, ডিম-দুধ, মসলা) অনুযায়ী দ্রুত ব্রাউজিং সুবিধা।
-2. **দাম বাড়া-কমার তাৎক্ষণিক সারসংক্ষেপ:** হোম পেজে আজ সবচেয়ে বেশি দাম বেড়েছে (▲) ও কমেছে (▼) এমন শীর্ষ ৬টি করে পণ্যের তালিকা এবং সকল ৩৩টি পণ্যের রেসপন্সিভ গ্রিড।
-3. **বাংলা সংখ্যায় স্মার্ট প্রাইস সর্টিং:** ক্যাটাগরি পেজে বাংলা সংখ্যা সঠিকভাবে রূপান্তর করে সংখ্যাগত মান অনুযায়ী **ডিফল্ট**, **দাম: কম থেকে বেশি** এবং **দাম: বেশি থেকে কম** সর্টিং।
-4. **বাজারভিত্তিক পণ্যের বিস্তারিত বিশ্লেষণ (Protected Route):** লগইন করা ব্যবহারকারীদের জন্য পণ্যের বিস্তারিত পেজে সর্বনিম্ন, সর্বোচ্চ ও গড় দাম এবং দেশের বিভিন্ন বাজারের তুলনামূলক মূল্য তালিকা।
-5. **নিরাপদ অথেনটিকেশন ও প্রোফাইল আপডেট:** Better Auth (MongoDB) ব্যবহার করে ইমেইল/পাসওয়ার্ড ও Google সাইন ইন, রিয়েল-টাইম টোস্ট নোটিফিকেশন এবং প্রোফাইল থেকে ব্যবহারকারীর নাম হালনাগাদের সুবিধা।
+1. **Live Price Ticker & Category Navigation:** A scrolling price ticker below the navbar and quick browsing through 8 product categories (Rice, Lentils, Oil, Vegetables, Fish, Meat, Eggs & Dairy, and Spices).
 
-## 🛠️ ব্যবহৃত প্রযুক্তি (Technologies Used)
+2. **Daily Price Increase & Decrease Summary:** Displays the top 6 products with the highest price increases (▲) and decreases (▼) on the homepage, along with a responsive grid featuring all 33 products.
 
-- **Next.js 16 (App Router)** — সার্ভার/ক্লায়েন্ট কম্পোনেন্ট ও ডাইনামিক রাউটিং
-- **React 19 & TypeScript** — টাইপ-সেফ ইউজার ইন্টারফেস ডেভেলপমেন্ট
-- **Tailwind CSS v4 & HeroUI v3** — আধুনিক ও সম্পূর্ণ রেসপন্সিভ ডিজাইন সিস্টেম
-- **Better Auth + MongoDB** — ইমেইল/পাসওয়ার্ড ও Google OAuth অথেনটিকেশন ও সেশন ম্যানেজমেন্ট
-- **react-fast-marquee & react-hot-toast** — চলমান প্রাইস টিকার ও অ্যাকশন নোটিফিকেশন
+3. **Smart Price Sorting with Bengali Number Support:** Supports accurate numerical sorting on category pages, including Default, Price: Low to High, and Price: High to Low sorting options.
 
-## 🚀 লোকাল সেটআপ
+4. **Market-Based Product Price Analysis (Protected Route):** Logged-in users can access detailed product pages featuring minimum, maximum, and average prices, along with comparative price lists from different markets across Bangladesh.
+
+5. **Secure Authentication & Profile Updates:** Uses Better Auth (MongoDB) for email/password and Google Sign-In, real-time toast notifications, and user profile name updates.
+
+## 🛠️ Technologies Used
+
+- **Next.js 16 (App Router)** — Server and Client Components with dynamic routing.
+- **React 19 & TypeScript** — Type-safe user interface development.
+- **Tailwind CSS v4 & HeroUI v3** — Modern and fully responsive design system.
+- **Better Auth + MongoDB** — Email/password authentication, Google OAuth, and session management.
+- **react-fast-marquee & react-hot-toast** — Scrolling price ticker and action notifications.
+
+## 🚀 Local Setup
 
 ```bash
 npm install
 npm run dev
 ```
 
-অ্যাপ্লিকেশনটি চালু হলে `http://localhost:3000` ঠিকানায় ভিজিট করুন।
+Once the application starts, visit:

@@ -1,6 +1,7 @@
 import type { Category, Product } from "@/types/bazardor";
 
-const BASE_URL = "https://api.api-store.workers.dev/api/bazardor";
+const BASE_URL =
+  process.env.BAZARDOR_API_URL ?? "https://api.api-store.workers.dev/api/bazardor";
 
 export async function getCategories(): Promise<Category[]> {
   try {
