@@ -1,0 +1,28 @@
+import Link from "next/link";
+import { SignUpForm } from "@/components/SignUpForm";
+
+export default function SignUpPage() {
+  return (
+    <section className="mx-auto flex w-full max-w-md flex-col gap-6 px-4 py-10 sm:py-12">
+      <header className="text-center">
+        <h1 className="text-2xl font-bold text-zinc-900">
+          অ্যাকাউন্ট তৈরি করুন
+        </h1>
+        <p className="mt-1 text-sm text-zinc-500">
+          বিনা খরচে সাইন আপ করে সব বিস্তারিত দাম দেখুন।
+        </p>
+      </header>
+
+      <SignUpForm />
+
+      <p className="text-center text-sm">
+        <Link
+          href="/"
+          className="font-medium text-zinc-600 transition-colors hover:text-[#008236] hover:underline"
+        >
+          ← হোম পেজে ফিরে যান
+        </Link>
+      </p>
+    </section>
+  );
+}
