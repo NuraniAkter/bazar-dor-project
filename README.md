@@ -29,4 +29,4 @@ npm install
 npm run dev
 ```
 
-Once the application starts, visit:
+Once the application starts, visit: https://bazar-dor-mu-khaki.vercel.app/
